@@ -72,7 +72,13 @@ enum ModeloFundo {
   modelo3('Modelo 3', 'assets/fundos/3.png', 4),
   modelo4('Modelo 4', 'assets/fundos/4.png', 4),
   modelo5('Modelo 5', 'assets/fundos/5.png', 3),
-  modelo6('Modelo 6', 'assets/fundos/6.png', 3);
+  modelo6('Modelo 6', 'assets/fundos/6.png', 3),
+  modelo7('Modelo 7', 'assets/fundos/7.png', 4),
+  modelo8('Modelo 8', 'assets/fundos/8.png', 4),
+  modelo9('Modelo 9', 'assets/fundos/9.png', 4),
+  modelo10('Modelo 10', 'assets/fundos/10.png', 4),
+  modelo11('Modelo 11', 'assets/fundos/11.png', 3),
+  modelo12('Modelo 12', 'assets/fundos/12.png', 3);
 
   final String nome;
   final String imagePath;
